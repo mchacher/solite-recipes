@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "recipes": [
+    {
+      "id": "motion-light",
+      "version": "1.1.2",
+      "name": "Motion Light",
+      "description": "Turns on lights when motion is detected, turns off after a timeout with no motion. Supports lux threshold, failsafe max-on duration, and button override.",
+      "i18n": {
+        "fr": {
+          "name": "Lumière sur mouvement",
+          "description": "Allume les lumières quand un mouvement est détecté, éteint après un délai sans mouvement. Supporte un seuil de luminosité optionnel et une durée max d'allumage."
+        }
+      },
+      "icon": "Lightbulb",
+      "size": 15770,
+      "sha256": "29152f10502375eaf6a7dc3cd4229b2289997654f6942819fb92ac19c4682bd8",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28/motion-light-1.1.2.srs",
+      "minVersion": "0.1.2"
+    }
+  ]
+}
