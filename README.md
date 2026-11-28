@@ -13,6 +13,7 @@ the box.
 | Recipe | Version | Source |
 | --- | --- | --- |
 | `motion-light` | 1.1.2 | [`recipes/motion-light.js`](recipes/motion-light.js), Sowel's `sowel-recipe-motion-light` 1.1.2 |
+| `switch-light` | 1.0.0 | [`recipes/switch-light.js`](recipes/switch-light.js), Sowel's `sowel-recipe-switch-light` 1.0.0 |
 
 ## Files of a release
 

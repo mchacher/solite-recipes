@@ -15,8 +15,25 @@
       "icon": "Lightbulb",
       "size": 15770,
       "sha256": "29152f10502375eaf6a7dc3cd4229b2289997654f6942819fb92ac19c4682bd8",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28/motion-light-1.1.2.srs",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.2/motion-light-1.1.2.srs",
       "minVersion": "0.1.2"
+    },
+    {
+      "id": "switch-light",
+      "version": "1.0.0",
+      "name": "Switch Light",
+      "description": "Lights follow manual commands — any button press toggles lights on/off. For rooms without motion sensors, controlled via wall switches, remotes, or smart buttons.",
+      "i18n": {
+        "fr": {
+          "name": "Lumière sur interrupteur",
+          "description": "Allume ou éteint les lumières d'une pièce via un interrupteur ou une télécommande Zigbee. Chaque appui bascule l'état des lumières."
+        }
+      },
+      "icon": "ToggleRight",
+      "size": 6524,
+      "sha256": "bb0887d1e8f109306e3bd4bc6d5dbc76e2b848f0853e1207924f8a5b7c9f31f4",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.2/switch-light-1.0.0.srs",
+      "minVersion": "0.2.1"
     }
   ]
 }
