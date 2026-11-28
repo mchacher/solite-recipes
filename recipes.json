@@ -30,8 +30,8 @@
         }
       },
       "icon": "ToggleRight",
-      "size": 6524,
-      "sha256": "bb0887d1e8f109306e3bd4bc6d5dbc76e2b848f0853e1207924f8a5b7c9f31f4",
+      "size": 6479,
+      "sha256": "f388c949f1e789fede30e2aaa874fb3ca176d5c06aca68d3eb45e53071847a7e",
       "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.2/switch-light-1.0.0.srs",
       "minVersion": "0.2.1"
     }
