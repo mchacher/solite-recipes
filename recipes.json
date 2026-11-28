@@ -16,7 +16,15 @@
       "size": 15770,
       "sha256": "29152f10502375eaf6a7dc3cd4229b2289997654f6942819fb92ac19c4682bd8",
       "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-1.1.2.srs",
-      "minVersion": "0.1.2"
+      "minVersion": "0.1.2",
+      "needs": [
+        [
+          "data:motion"
+        ],
+        [
+          "light_onoff"
+        ]
+      ]
     },
     {
       "id": "switch-light",
@@ -33,7 +41,17 @@
       "size": 6479,
       "sha256": "f388c949f1e789fede30e2aaa874fb3ca176d5c06aca68d3eb45e53071847a7e",
       "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/switch-light-1.0.0.srs",
-      "minVersion": "0.2.1"
+      "minVersion": "0.2.1",
+      "needs": [
+        [
+          "button"
+        ],
+        [
+          "light_onoff",
+          "light_dimmable",
+          "light_color"
+        ]
+      ]
     },
     {
       "id": "motion-light-dimmable",
@@ -50,7 +68,16 @@
       "size": 19871,
       "sha256": "433e2554d8115c0f6706a38f7147246c7427067820767f65e08a4c2423ab0431",
       "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-dimmable-1.0.2.srs",
-      "minVersion": "0.3.0"
+      "minVersion": "0.3.0",
+      "needs": [
+        [
+          "data:motion"
+        ],
+        [
+          "light_dimmable",
+          "light_color"
+        ]
+      ]
     },
     {
       "id": "schedule-on-off",
@@ -105,7 +132,15 @@
       "size": 18914,
       "sha256": "5057e5926466a6b835248ec3ab32794171cacdf76dd6a14ba6688523e570cdd9",
       "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/presence-thermostat-1.2.0.srs",
-      "minVersion": "0.3.0"
+      "minVersion": "0.3.0",
+      "needs": [
+        [
+          "data:motion"
+        ],
+        [
+          "thermostat"
+        ]
+      ]
     },
     {
       "id": "state-watch",
