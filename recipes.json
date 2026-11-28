@@ -15,7 +15,7 @@
       "icon": "Lightbulb",
       "size": 15770,
       "sha256": "29152f10502375eaf6a7dc3cd4229b2289997654f6942819fb92ac19c4682bd8",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.2/motion-light-1.1.2.srs",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-1.1.2.srs",
       "minVersion": "0.1.2"
     },
     {
@@ -32,8 +32,97 @@
       "icon": "ToggleRight",
       "size": 6479,
       "sha256": "f388c949f1e789fede30e2aaa874fb3ca176d5c06aca68d3eb45e53071847a7e",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.2/switch-light-1.0.0.srs",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/switch-light-1.0.0.srs",
       "minVersion": "0.2.1"
+    },
+    {
+      "id": "motion-light-dimmable",
+      "version": "1.0.2",
+      "name": "Motion Light (Dimmable)",
+      "description": "Turns on dimmable lights when motion is detected with brightness control. Supports up to 3 brightness time slots, manual brightness override detection, lux threshold, and button toggle.",
+      "i18n": {
+        "fr": {
+          "description": "Allume les lumières dimmables quand un mouvement est détecté avec contrôle de luminosité. Supporte jusqu'à 3 plages horaires de luminosité, détection de changement manuel, seuil de luminosité et boutons.",
+          "name": "Lumière dimmable sur mouvement"
+        }
+      },
+      "icon": "SunDim",
+      "size": 19871,
+      "sha256": "433e2554d8115c0f6706a38f7147246c7427067820767f65e08a4c2423ab0431",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-dimmable-1.0.2.srs",
+      "minVersion": "0.3.0"
+    },
+    {
+      "id": "schedule-on-off",
+      "version": "2.0.2",
+      "name": "Schedule On/Off",
+      "description": "Scheduled on/off for any on/off equipment: fixed time, sunrise or sunset, up to 3 daily windows",
+      "i18n": {
+        "fr": {
+          "description": "Plages horaires marche/arrêt pour des équipements on/off : heure fixe, lever ou coucher du soleil, jusqu'à 3 créneaux par jour",
+          "name": "Programmation horaire"
+        }
+      },
+      "icon": "CalendarClock",
+      "size": 12549,
+      "sha256": "ab1b772a26056bedd60e192de524a12d6e494185e3025851d11a338582fe7a64",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/schedule-on-off-2.0.2.srs",
+      "minVersion": "0.3.0"
+    },
+    {
+      "id": "state-trigger-light",
+      "version": "0.2.3",
+      "name": "State-Triggered Light",
+      "description": "Turn lights on for a fixed duration when a watched equipment's state changes to a configured target value (e.g. gate → open at night).",
+      "i18n": {
+        "fr": {
+          "description": "Allume des lumières pour une durée fixe quand l'état d'un équipement passe à une valeur cible (ex: portail ouvert la nuit).",
+          "name": "Lumière sur changement d'état"
+        }
+      },
+      "icon": "Bell",
+      "size": 9659,
+      "sha256": "1a9f043f91bb8c8b4a59b83bc29973505befc516177860f9180b302d12138859",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/state-trigger-light-0.2.3.srs",
+      "minVersion": "0.3.0"
+    },
+    {
+      "id": "presence-thermostat",
+      "version": "1.2.0",
+      "name": "Presence Thermostat",
+      "description": "Adjusts thermostat setpoint based on zone presence. Sends comfort temperature when motion is detected, switches to eco after a timeout with no motion. Supports night mode (fixed setpoint during night window, ignoring presence), weekday/weekend preheat windows, cocoon mode (button-triggered boost), and manual override detection.",
+      "i18n": {
+        "en": {
+          "description": "Adjusts thermostat setpoint based on zone presence. Sends comfort temperature when motion is detected, switches to eco after a timeout with no motion.",
+          "name": "Presence Thermostat"
+        },
+        "fr": {
+          "description": "Ajuste la consigne du thermostat en fonction de la présence dans la zone. Envoie la température confort quand un mouvement est détecté, passe en éco après un délai sans mouvement. Supporte un mode nuit (consigne fixe pendant la plage nocturne, indépendamment de la présence), des plages de préchauffe semaine/week-end, un mode cocoon (boost par bouton), et la détection de changement manuel.",
+          "name": "Thermostat présence"
+        }
+      },
+      "icon": "Thermometer",
+      "size": 18914,
+      "sha256": "5057e5926466a6b835248ec3ab32794171cacdf76dd6a14ba6688523e570cdd9",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/presence-thermostat-1.2.0.srs",
+      "minVersion": "0.3.0"
+    },
+    {
+      "id": "state-watch",
+      "version": "3.1.0",
+      "name": "State Watch",
+      "description": "Monitor an equipment data key and raise an alarm while the value stays in a watched state. Permanent by default, with an optional delay and time window. Re-notification is configured on the notification itself.",
+      "i18n": {
+        "fr": {
+          "description": "Surveille une donnée d'équipement et déclenche une alarme tant que la valeur reste dans un état donné. Surveillance permanente par défaut, avec délai et créneau horaire optionnels. La re-notification se règle sur la notification.",
+          "name": "Surveillance d'état"
+        }
+      },
+      "icon": "Eye",
+      "size": 11743,
+      "sha256": "cf51af4f061d20cb968306320262f65a15fa31a31bb14256480ea7213a692575",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/state-watch-3.1.0.srs",
+      "minVersion": "0.3.0"
     }
   ]
 }

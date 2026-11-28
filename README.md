@@ -14,13 +14,18 @@ the box.
 | --- | --- | --- |
 | `motion-light` | 1.1.2 | [`recipes/motion-light.js`](recipes/motion-light.js), Sowel's `sowel-recipe-motion-light` 1.1.2 |
 | `switch-light` | 1.0.0 | [`recipes/switch-light.js`](recipes/switch-light.js), Sowel's `sowel-recipe-switch-light` 1.0.0 |
+| `motion-light-dimmable` | 1.0.2 | [`recipes/motion-light-dimmable.js`](recipes/motion-light-dimmable.js), Sowel's `sowel-recipe-motion-light-dimmable` 1.0.2 |
+| `schedule-on-off` | 2.0.2 | [`recipes/schedule-on-off.js`](recipes/schedule-on-off.js), Sowel's `sowel-recipe-schedule-on-off` 2.0.2 |
+| `state-trigger-light` | 0.2.3 | [`recipes/state-trigger-light.js`](recipes/state-trigger-light.js), Sowel's `sowel-recipe-state-trigger-light` 0.2.3 |
+| `presence-thermostat` | 1.2.0 | [`recipes/presence-thermostat.js`](recipes/presence-thermostat.js), Sowel's `sowel-recipe-presence-thermostat` 1.2.0 |
+| `state-watch` | 3.1.0 | [`recipes/state-watch.js`](recipes/state-watch.js), Sowel's `sowel-recipe-state-watch` 3.1.0 |
 
 ## Files of a release
 
 - `recipes.json`: `{"format": 1, "recipes": [{id, version, name, description, i18n?, icon?, size,
   sha256, url, minVersion?}]}`, at most 32 entries and 32 KB; unsigned, each file it points to
   being signed and pinned by its SHA-256.
-- `<id>-<version>.srs`: the script signed with the recipe key (at most 16 KB).
+- `<id>-<version>.srs`: the script signed with the recipe key (at most 32 KB of script; the box needs Solite 0.3.0 for the recipes whose `minVersion` says so).
 
 ## Adding or updating a recipe
 
