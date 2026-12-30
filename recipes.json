@@ -3,7 +3,7 @@
   "recipes": [
     {
       "id": "motion-light",
-      "version": "1.1.2",
+      "version": "1.1.4",
       "name": "Motion Light",
       "description": "Turns on lights when motion is detected, turns off after a timeout with no motion. Supports lux threshold, failsafe max-on duration, and button override.",
       "i18n": {
@@ -13,9 +13,9 @@
         }
       },
       "icon": "Lightbulb",
-      "size": 15770,
-      "sha256": "29152f10502375eaf6a7dc3cd4229b2289997654f6942819fb92ac19c4682bd8",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-1.1.2.srs",
+      "size": 17666,
+      "sha256": "c2e09406ba0d9f46fbc27dbac5fd24ec70f8b686159a4b25285d2af48a86d3e1",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.12.30.2/motion-light-1.1.4.srs",
       "minVersion": "0.1.2",
       "needs": [
         [
@@ -55,7 +55,7 @@
     },
     {
       "id": "motion-light-dimmable",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "name": "Motion Light (Dimmable)",
       "description": "Turns on dimmable lights when motion is detected with brightness control. Supports up to 3 brightness time slots, manual brightness override detection, lux threshold, and button toggle.",
       "i18n": {
@@ -65,9 +65,9 @@
         }
       },
       "icon": "SunDim",
-      "size": 19871,
-      "sha256": "433e2554d8115c0f6706a38f7147246c7427067820767f65e08a4c2423ab0431",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/motion-light-dimmable-1.0.2.srs",
+      "size": 22268,
+      "sha256": "6da59f7f61116aa794f551f6d23c361fb7f443310c46023bea98b93fbe34b4a9",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.12.30.2/motion-light-dimmable-1.0.4.srs",
       "minVersion": "0.3.0",
       "needs": [
         [
