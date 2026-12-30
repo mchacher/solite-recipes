@@ -15,7 +15,7 @@ the box.
 | `motion-light` | 1.1.2 | [`recipes/motion-light.js`](recipes/motion-light.js), Sowel's `sowel-recipe-motion-light` 1.1.2 |
 | `switch-light` | 1.0.0 | [`recipes/switch-light.js`](recipes/switch-light.js), Sowel's `sowel-recipe-switch-light` 1.0.0 |
 | `motion-light-dimmable` | 1.0.2 | [`recipes/motion-light-dimmable.js`](recipes/motion-light-dimmable.js), Sowel's `sowel-recipe-motion-light-dimmable` 1.0.2 |
-| `schedule-on-off` | 2.0.2 | [`recipes/schedule-on-off.js`](recipes/schedule-on-off.js), Sowel's `sowel-recipe-schedule-on-off` 2.0.2 |
+| `schedule-on-off` | 2.0.4 (Solite 0.15.0) | [`recipes/schedule-on-off.js`](recipes/schedule-on-off.js), Sowel's `sowel-recipe-schedule-on-off` 2.0.3, and one step more: a window whose end was missed while the box was off is switched off |
 | `state-trigger-light` | 0.2.3 | [`recipes/state-trigger-light.js`](recipes/state-trigger-light.js), Sowel's `sowel-recipe-state-trigger-light` 0.2.3 |
 | `presence-thermostat` | 1.2.0 | [`recipes/presence-thermostat.js`](recipes/presence-thermostat.js), Sowel's `sowel-recipe-presence-thermostat` 1.2.0 |
 | `state-watch` | 3.1.0 | [`recipes/state-watch.js`](recipes/state-watch.js), Sowel's `sowel-recipe-state-watch` 3.1.0 |

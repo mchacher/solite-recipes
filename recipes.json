@@ -81,7 +81,7 @@
     },
     {
       "id": "schedule-on-off",
-      "version": "2.0.2",
+      "version": "2.0.4",
       "name": "Schedule On/Off",
       "description": "Scheduled on/off for any on/off equipment: fixed time, sunrise or sunset, up to 3 daily windows",
       "i18n": {
@@ -91,10 +91,10 @@
         }
       },
       "icon": "CalendarClock",
-      "size": 12549,
-      "sha256": "ab1b772a26056bedd60e192de524a12d6e494185e3025851d11a338582fe7a64",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.11.28.3/schedule-on-off-2.0.2.srs",
-      "minVersion": "0.3.0"
+      "size": 15365,
+      "sha256": "937da98689d7b54f7ea6195a15b6f14613c88c5ccd151989a3b82d7bd5ff3a2c",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.12.30/schedule-on-off-2.0.4.srs",
+      "minVersion": "0.15.0"
     },
     {
       "id": "state-trigger-light",
