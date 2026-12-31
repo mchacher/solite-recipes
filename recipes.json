@@ -55,19 +55,19 @@
     },
     {
       "id": "motion-light-dimmable",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "name": "Motion Light (Dimmable)",
       "description": "Turns on dimmable lights when motion is detected with brightness control. Supports up to 3 brightness time slots, manual brightness override detection, lux threshold, and button toggle.",
       "i18n": {
         "fr": {
-          "description": "Allume les lumières dimmables quand un mouvement est détecté avec contrôle de luminosité. Supporte jusqu'à 3 plages horaires de luminosité, détection de changement manuel, seuil de luminosité et boutons.",
+          "description": "Allume les lumières dimmables quand un mouvement est détecté avec contrôle de luminosité. Supporte jusqu'à 3 créneaux horaires de luminosité, détection de changement manuel, seuil de luminosité et boutons.",
           "name": "Lumière dimmable sur mouvement"
         }
       },
       "icon": "SunDim",
-      "size": 22268,
-      "sha256": "6da59f7f61116aa794f551f6d23c361fb7f443310c46023bea98b93fbe34b4a9",
-      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.12.30.2/motion-light-dimmable-1.0.4.srs",
+      "size": 22520,
+      "sha256": "97e83134ba83cd7be1d80a4496122c0d4b786c1e11362d14d7d218dd1c3da2e5",
+      "url": "https://github.com/mchacher/solite-recipes/releases/download/v2026.12.31/motion-light-dimmable-1.0.5.srs",
       "minVersion": "0.3.0",
       "needs": [
         [
